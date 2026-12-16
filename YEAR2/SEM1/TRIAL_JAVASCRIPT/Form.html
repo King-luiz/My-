@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #370399;
+        }
+        
+        h2 {
+            color: #da0303;
+            text-align: center;
+        }
+        
+        form {
+            width: 300px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #e2049f;
+            border-radius: 5px;
+            background-color: #049ae0;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 10px;
+            color: #570404;
+        }
+        
+        input[type="text"],
+        select {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #059b26;
+            border-radius: 3px;
+        }
+        
+        button[type="submit"] {
+            background-color: #c708c7;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        
+        button[type="submit"]:hover {
+            background-color: #cccf06;
+        }
+    </style>
+</head>
+<body>
+    <h2>Add Student</h2>
+    <form method="POST" action="">
+        <label>Reg No:</label>
+        <input type="text" name="regno" required>
+        <label>First Name:</label>
+        <input type="text" name="firstname" required>
+        <label>Last Name:</label>
+        <input type="text" name="lastname" required>
+        <label>Gender:</label>
+         <select name="gender" id="gender" required>
+         <option value="" selected>Select</option>
+         <option value="Male">Male</option>
+         <option value="Female">Female</option>
+     </select><br><br>
+         <button type="submit" name="save">Save Student</button>
+     </form>
+
+</body>
+</html>
